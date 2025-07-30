@@ -21,7 +21,7 @@
         <div class="timer"></div>
     </div>
 ```
-5. Insert a header:
+6. Insert a header:
 ```html
     <div class="container">
         <div class="timer">
@@ -29,7 +29,7 @@
         </div>
     </div>
 ```  
-6. Write the following comand to create a div `div.button-container`:
+7. Write the following comand to create a div `div.button-container`:
 ```html
     <div class="container">
         <div class="timer">
@@ -40,7 +40,7 @@
         </div>
     </div>
 ``` 
-7. Write the following comand to create a button `button.button`:
+8. Write the following comand to create a button `button.button`:
 ```html
     <div class="container">
         <div class="timer">
@@ -52,7 +52,7 @@
     </div>
 ``` 
 To this tag we plan to add to ad the id.
-8. Write the following comand to create a 2 more button `button.button`:
+9. Write the following comand to create a 2 more button `button.button`:
 ```html
     <div class="container">
         <div class="timer">
@@ -65,7 +65,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ```
-9. Create a Main
+10. Create a Main
 ```html
     <div class="container">
         <div class="timer">
@@ -81,7 +81,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ```
-9. Write the following comand to create a div `div.pomodoro`
+11. Write the following comand to create a div `div.pomodoro`
 ```html
     <div class="container">
         <div class="timer">
@@ -98,7 +98,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ``` 
-10. Write the following comand to create a div `div#pomodoro-timer`
+12. Write the following comand to create a div `div#pomodoro-timer`
 ```html
     <div class="container">
         <div class="timer">
@@ -117,7 +117,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ``` 
-11. Write the following comand to create a h1 `h1.time`
+13. Write the following comand to create a h1 `h1.time`
 ```html
     <div class="container">
         <div class="timer">
@@ -137,7 +137,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ```
-12.  Copy the header two times and updae the id for long and short time 
+14.  Copy the header two times and updae the id for long and short time 
 ```html
     <div class="container">
         <div class="timer">
@@ -163,7 +163,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ```
-13. Add two more buttons for start and stop
+15. Add two more buttons for start and stop
 ```html
     <div class="container">
         <div class="timer">
