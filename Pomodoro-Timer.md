@@ -1,5 +1,7 @@
 # HOW to Create POMODORO
 
+## Write HTML
+
 1. Creamos el Boiler Plate de HTML
 2. Update the title page:
 ```html
@@ -7,8 +9,117 @@
 ```
 3. Write the following comand to create a div `div#timer-message`:
 ```html
-    <div id="timer-message"></div>
+    <div id="timer-message">Please select a timer before starting</div>
 ```
+4. Write the following comand to create a div `div.container`:
+```html
+    <div class="container"></div>
+```
+5. Write the following comand to create a div `div.timer`:
+```html
+    <div class="container">
+        <div class="timer"></div>
+    </div>
+```
+5. Insert a header:
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+        </div>
+    </div>
+```  
+6. Write the following comand to create a div `div.button-container`:
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+
+            </div>
+        </div>
+    </div>
+``` 
+7. Write the following comand to create a button `button.button`:
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Pomodoro</button>
+            </div>
+        </div>
+    </div>
+``` 
+To this tag we plan to add to ad the id.
+8. Write the following comand to create a 2 more button `button.button`:
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Pomodoro</button>
+                <button class="button" id="short-break">Short Break</button>
+                <button class="button" id="long-break">Long Break</button>
+            </div>
+        </div>
+    </div>
+```
+9. Create a Main
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Pomodoro</button>
+                <button class="button" id="short-break">Short Break</button>
+                <button class="button" id="long-break">Long Break</button>
+            </div>
+            <main>
+
+            </main>    
+        </div>
+    </div>
+```
+9. Write the following comand to create a div `div.pomodoro`
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Pomodoro</button>
+                <button class="button" id="short-break">Short Break</button>
+                <button class="button" id="long-break">Long Break</button>
+            </div>
+            <main>
+                <div class="pomodoro">
+                </div>
+            </main>    
+        </div>
+    </div>
+``` 
+10. Write the following comand to create a div `div#pomodoro-timer`
+```html
+    <div class="container">
+        <div class="timer">
+            <h1>Pomodoro Timer</h1>
+            <div class="button-container">
+                <button class="button" id="pomodoro-session">Pomodoro</button>
+                <button class="button" id="short-break">Short Break</button>
+                <button class="button" id="long-break">Long Break</button>
+            </div>
+            <main>
+                <div class="pomodoro">
+                    <div class="pomodoro-timer">
+                    </div>
+                </div>
+            </main>    
+        </div>
+    </div>
+``` 
+## Write CSS
 
 
+
+## Write JS
 
