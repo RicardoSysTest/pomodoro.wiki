@@ -1,4 +1,4 @@
-# HOW to Create POMODORO
+# [HOW to Create POMODORO](https://www.youtube.com/watch?v=ssm8udYdny0)
 
 ## Write HTML
 
@@ -7,11 +7,11 @@
 ```html
     <title>Pomodoro Timer | Focus</title>
 ```
-3. Write the following comand to create a div `div#timer-message`:
+3. Write the following comando to create a div `div#timer-message`:
 ```html
     <div id="timer-message">Please select a timer before starting</div>
 ```
-4. Write the following comand to create a div `div.container`:
+4. Write the following comando to create a div `div.container`:
 ```html
     <div class="container"></div>
 ```
@@ -29,7 +29,7 @@
         </div>
     </div>
 ```  
-7. Write the following comand to create a div `div.button-container`:
+7. Write the following comando to create a div `div.button-container`:
 ```html
     <div class="container">
         <div class="timer">
