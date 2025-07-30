@@ -5,7 +5,10 @@
 ```html
     <title>Pomodoro Timer | Focus</title>
 ```
-
+3. Write the following comand to create a div `div#timer-message`:
+```html
+    <div id="timer-message"></div>
+```
 
 
 
