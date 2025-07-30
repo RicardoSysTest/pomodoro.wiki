@@ -81,7 +81,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ```
-9. Write the following comand to create a div `div.pomodoro`
+10. Write the following comand to create a div `div.pomodoro`
 ```html
     <div class="container">
         <div class="timer">
@@ -98,7 +98,7 @@ To this tag we plan to add to ad the id.
         </div>
     </div>
 ``` 
-10. Write the following comand to create a div `div#pomodoro-timer`
+11. Write the following comand to create a div `div#pomodoro-timer`
 ```html
     <div class="container">
         <div class="timer">
