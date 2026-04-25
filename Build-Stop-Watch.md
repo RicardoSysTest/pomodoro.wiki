@@ -66,6 +66,54 @@ const rl = readline.createInterface({
   }
 })
 ```
+8. Creamos una funcion para detener el timer
+```js
+const stop = ()=>{
+     if(running){
+       endTime = new Date();
+       running = false;
+       const elapsedTime = (endTime - startTime)/1000
+       console.log("Stopwatch. Elapsed Time: ${elapsedTime}s");
+    }
+    else{
+       console.log("Stopwatch is not running")
+    }
+}
+```
+9. Por ultimo vamos a crear una funcion de mnenu
+```js
+const showMenu = ()=>{
+   console.log("\nStopwatch");
+   console.log("1. Start");
+   console.log("2. Stop");
+   console.log("3. Quit");
+}
+```
+10 Creamos una funcion principal
+```js
+const main = ()=>{
+   showMenu()
+   rl.question("Enter your choice",(choice)=>{
+      switch(choice){
+        case '1':
+            start();
+            break
+       case '2':
+            stop();
+            break       
+       case '3':
+            rl.close();
+            return;
+       default:
+            console.log("Invalid Choice, Please Try again")
+            break;
+      }
+      main();
+   })
+}
+
+main();
+```
 
 ## Fuente de informacion
 * [Build a Simple Stopwatch in Node.Js](https://www.youtube.com/watch?v=ECMccEu1Kzk)
